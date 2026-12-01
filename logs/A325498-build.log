@@ -1,0 +1,5 @@
+⚠ [9047/9049] Built OeisProofs.A325498 (2.7s)
+warning: OeisProofs/A325498.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: OeisProofs/A325498.lean:171:0: 'OEIS.A325498.hati_succ_sub_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9048/9049] Built OeisProofs (2.1s)
+Build completed successfully (9049 jobs).

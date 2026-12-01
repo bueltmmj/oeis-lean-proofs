@@ -1,0 +1,9 @@
+date_utc: 2026-12-01T06:29:16Z
+os: Ubuntu 26.04.1 LTS (Linux 7.0.0-1018-aws x86_64)
+lean: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+lake: Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+mathlib_rev: 56a005855ea17e0b0958f73ec801ae140b0a1679
+source_sha256: c0fca31e11c27e6ccae5b716a91dd8677c26143789b37315e97c68790075a210  OeisProofs/A325498.lean
+lake_build_exit: 0
+lean_file_exit: 0
+leanchecker_exit: 0

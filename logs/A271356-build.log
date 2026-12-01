@@ -1,0 +1,8 @@
+⚠ [9047/9050] Replayed OeisProofs.A325498
+warning: OeisProofs/A325498.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: OeisProofs/A325498.lean:171:0: 'OEIS.A325498.hati_succ_sub_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9048/9050] Built OeisProofs.A271356 (3.8s)
+warning: OeisProofs/A271356.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: OeisProofs/A271356.lean:416:0: 'OEIS.A271356.fibProd_succ_sub_mem_range_fib' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9049/9050] Built OeisProofs (2.1s)
+Build completed successfully (9050 jobs).
