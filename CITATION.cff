@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: >-
+  If you use these proofs, please cite this repository at the tag v1.0,
+  together with the OEIS entries concerned.
+type: software
+title: "OEIS conjectures proved in Lean"
+authors:
+  - family-names: Bueltmann
+    given-names: Michael
+repository-code: "https://github.com/bueltmmj/oeis-lean-proofs"
+url: "https://github.com/bueltmmj/oeis-lean-proofs/releases/tag/v1.0"
+version: "v1.0"
+date-released: "2026-12-01"
+license: Apache-2.0
+abstract: >-
+  Lean 4 proofs, built on Mathlib and checked by the Lean kernel, of two
+  conjectures recorded in the OEIS. A325498: every difference of consecutive
+  terms of A036668 (the Hati numbers) is 1, 2, 3 or 4. A271356: every
+  difference of consecutive terms of A271354 (the products of two distinct
+  Fibonacci numbers greater than 1), except the first, is a Fibonacci number.
+  Both main theorems use only the axioms propext, Classical.choice and
+  Quot.sound, and the compiled modules were replayed through the Lean kernel
+  checker. The A271356 statement is a short step beyond Kimberling (2004) and
+  the proof recorded in OEIS A049998; see logs/prior-work.md. The statements,
+  proofs and Lean code were produced with Claude, an AI model made by
+  Anthropic, under the author's direction. The proofs have been checked by
+  machine only.
+keywords:
+  - Lean
+  - formal mathematics
+  - OEIS
+  - integer sequences
+  - Fibonacci numbers
+references:
+  - type: database
+    title: "The On-Line Encyclopedia of Integer Sequences, entries A325498, A036668, A271356 and A271354"
+    authors:
+      - name: "OEIS Foundation Inc."
+    url: "https://oeis.org"
+    notes: "Source of the two conjectures, in entries contributed by Clark Kimberling."
+  - type: article
+    title: "Orderings of products of Fibonacci numbers"
+    authors:
+      - family-names: Kimberling
+        given-names: Clark
+    journal: "The Fibonacci Quarterly"
+    volume: 42
+    issue: 1
+    year: 2004
+    start: 28
+    end: 35
+    url: "https://www.fq.math.ca/Papers1/42-1/quartkimberling01_2004.pdf"
+    notes: "Related earlier result, for the list in which 1 is allowed as a factor."
+  - type: software
+    title: "Mathlib"
+    authors:
+      - name: "The mathlib Community"
+    repository-code: "https://github.com/leanprover-community/mathlib4"
+    commit: "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    notes: "Dependency, pinned at the tag v4.35.0."

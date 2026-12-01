@@ -1,6 +1,6 @@
 # OEIS conjectures proved in Lean
 
-Small conjectures recorded in entries of the [OEIS](https://oeis.org) (Online
+Small conjectures recorded in entries of the [OEIS](https://oeis.org) (On-Line
 Encyclopedia of Integer Sequences), each stated and proved in Lean 4 with
 Mathlib, so that the proof is checked by machine.
 
@@ -186,6 +186,11 @@ Lean kernel has checked the formal versions.
 
 A search of the OEIS entries and the literature for an earlier proof is
 recorded in [logs/prior-work.md](logs/prior-work.md).
+
+## Citing
+
+Citation details are in [CITATION.cff](CITATION.cff). On GitHub, "Cite this
+repository" on the main page gives the same information in ready-made formats.
 
 ## License
 
